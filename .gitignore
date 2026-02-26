@@ -1,0 +1,36 @@
+# 个人数据目录（隐私保护）
+日记/
+情绪/
+感恩/
+成就/
+
+# 合并后的文件（包含个人数据）
+*_merged.md
+
+# 分析输出文件
+*.xlsx
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
